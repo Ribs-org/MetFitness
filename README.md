@@ -32,6 +32,7 @@ Estos valores son de relleno y deben cambiarse por los reales (todos están en `
 | WhatsApp | `+56 9 1234 5678` (`wa.me/56912345678`, 3 apariciones) | Contacto y botón flotante |
 | Precios de planes | $35.000 / $30.000 / $24.000 mensuales | Sección Planes |
 | Estadísticas | +500 socios, 4.9★ en Google | Hero y Nosotros |
+| Reseña de Google | Cita de "Carolina M." (inventada) | Hero, bajo las estadísticas — reemplazar por la reseña real mejor valorada |
 | Textos de FAQ | Políticas de pago/congelamiento/matrícula | Sección FAQ |
 
 Datos ya confirmados: ticket diario $5.000, horarios (L-V 06:30–22:00,

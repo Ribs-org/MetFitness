@@ -164,6 +164,27 @@ img, svg { display: block; }
   display: block;
 }
 .hero__stats span { color: var(--muted); font-size: 0.9rem; }
+.hero__review {
+  max-width: 34rem;
+  margin-top: 2rem;
+  padding: 1.25rem 1.5rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--accent);
+  border-radius: 0 0.75rem 0.75rem 0;
+}
+.hero__review-stars {
+  color: var(--accent);
+  letter-spacing: 0.15em;
+  font-size: 0.9rem;
+  margin-bottom: 0.5rem;
+}
+.hero__review blockquote {
+  font-size: 0.98rem;
+  color: var(--text);
+  margin-bottom: 0.5rem;
+}
+.hero__review figcaption { color: var(--muted); font-size: 0.85rem; }
 
 /* ===== Sections ===== */
 .section { padding: 6rem 0; }
